@@ -13,8 +13,13 @@ body {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  /* Customize colors! */
-  background: #f0f0f0;
+  background-color: #b7e7fa;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 10%), rgb(255 255 255 / 10%)),
+    url("../Images/Bright Cartoon Cloudscape.png");
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
   color: #333;
 }
 h2 {
